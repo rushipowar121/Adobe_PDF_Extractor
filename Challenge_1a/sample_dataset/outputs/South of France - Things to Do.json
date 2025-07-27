@@ -1,0 +1,35 @@
+{
+  "title": "Introduction",
+  "outline": [
+    {
+      "level": "H2",
+      "text": "Introduction",
+      "page": 0
+    },
+    {
+      "level": "H1",
+      "text": "Festivals and Events",
+      "page": 5
+    },
+    {
+      "level": "H1",
+      "text": "Relaxation and Wellness",
+      "page": 6
+    },
+    {
+      "level": "H1",
+      "text": "Family-Friendly Activities",
+      "page": 8
+    },
+    {
+      "level": "H1",
+      "text": "Outdoor Adventures",
+      "page": 8
+    },
+    {
+      "level": "H3",
+      "text": "Conclusion",
+      "page": 12
+    }
+  ]
+}
