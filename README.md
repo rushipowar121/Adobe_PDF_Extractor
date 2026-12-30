@@ -1,6 +1,6 @@
-# Adobe PDF Extractor — Adobe India Hackathon 2025
+# Adobe PDF Extractor — Adobe India Hackathon 
 
-This repository contains solutions for **Challenge 1A** and **Challenge 1B** of the Adobe India Hackathon 2025, focused on offline PDF layout analysis, structured outline extraction, and persona-driven document retrieval/ranking.
+This repository contains solutions for **Challenge 1A** and **Challenge 1B** of the Adobe India Hackathon , focused on offline PDF layout analysis, structured outline extraction, and persona-driven document retrieval/ranking.
 
 ## Repository Structure
 
