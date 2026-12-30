@@ -18,12 +18,12 @@
     },
     {
       "level": "H2",
-      "text": "1. Introduction to the Foundation Level Extensions",
+      "text": "1. Introduction to the Foundation Level Extensions This overview document is intended for anyone with an interest in the ISTQB Foundation Level Extensions who wants a high-level introduction to the leading principles and an overview of the individual extension syllabi.",
       "page": 5
     },
     {
       "level": "H2",
-      "text": "2. Introduction to Foundation Level Agile Tester Extension",
+      "text": "2. Introduction to Foundation Level Agile Tester Extension The certification for Foundation Level Extension – Agile Tester is designed for professionals who are working within Agile environments. It is also for professionals who are planning to start implementing Agile methods in the near future, or are working within companies that plan to do so, The certification provides an advantage for those who would like to know the required Agile activities, roles, methods, and methodologies specific to their role.",
       "page": 6
     },
     {
@@ -58,7 +58,7 @@
     },
     {
       "level": "H1",
-      "text": "3. Overview of the Foundation Level Extension – Agile Tester\nSyllabus",
+      "text": "3. Overview of the Foundation Level Extension – Agile Tester Syllabus",
       "page": 9
     },
     {
@@ -74,6 +74,11 @@
     {
       "level": "H3",
       "text": "4. References",
+      "page": 11
+    },
+    {
+      "level": "H3",
+      "text": "4.1 Trademarks",
       "page": 11
     }
   ]

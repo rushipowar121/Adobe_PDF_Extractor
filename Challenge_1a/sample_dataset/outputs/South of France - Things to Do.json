@@ -2,22 +2,37 @@
   "title": "Introduction",
   "outline": [
     {
-      "level": "H2",
-      "text": "Introduction",
-      "page": 0
+      "level": "H3",
+      "text": "Coastal Adventures",
+      "page": 1
     },
     {
-      "level": "H1",
+      "level": "H2",
+      "text": "Beach Hopping",
+      "page": 1
+    },
+    {
+      "level": "H3",
+      "text": "Outdoor Activities",
+      "page": 3
+    },
+    {
+      "level": "H2",
+      "text": "Wine Tasting",
+      "page": 4
+    },
+    {
+      "level": "H3",
       "text": "Festivals and Events",
       "page": 5
     },
     {
-      "level": "H1",
+      "level": "H3",
       "text": "Relaxation and Wellness",
       "page": 6
     },
     {
-      "level": "H1",
+      "level": "H3",
       "text": "Family-Friendly Activities",
       "page": 8
     },
@@ -27,7 +42,17 @@
       "page": 8
     },
     {
+      "level": "H1",
+      "text": "Educational Experiences",
+      "page": 8
+    },
+    {
       "level": "H3",
+      "text": "Nightlife and Entertainment",
+      "page": 10
+    },
+    {
+      "level": "H2",
       "text": "Conclusion",
       "page": 12
     }

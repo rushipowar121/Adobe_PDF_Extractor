@@ -2,87 +2,97 @@
   "title": "GNU Free Documentation License",
   "outline": [
     {
-      "level": "H3",
+      "level": "H2",
+      "text": "मराठी",
+      "page": 0
+    },
+    {
+      "level": "H2",
       "text": "सारांश",
       "page": 0
     },
     {
-      "level": "H2",
-      "text": "GNU Free Documentation License\n१३",
+      "level": "H3",
+      "text": "GNU Free Documentation License १३ १ࢦादࡰऐवजातलाटेक्-मۀेप्रचࣽलतअसणार्‍याअनेकइंग्रजीसंज्ञांसाठीपयЄयीमराठीसंज्ञावापर؜ातआ߰ा",
       "page": 0
     },
     {
-      "level": "H3",
+      "level": "H1",
+      "text": "GNU Free Documentation License १३",
+      "page": 0
+    },
+    {
+      "level": "H2",
       "text": "परवाना",
       "page": 1
     },
     {
-      "level": "H3",
-      "text": "१\nप्र࠼ावना",
+      "level": "H2",
+      "text": "१ प्र࠼ावना",
       "page": 2
     },
     {
-      "level": "H1",
-      "text": "१\nप्र࠼ावना देवनागरࢧࣅदसרासाठࢦटाकावयाԖाआज्ञा",
+      "level": "H2",
+      "text": "१ प्र࠼ावना देवनागरࢧࣅदसרासाठࢦटाकावयाԖाआज्ञा",
       "page": 2
     },
     {
-      "level": "H3",
-      "text": "२.१\nअडचणदाखवणे",
+      "level": "H2",
+      "text": "२.१ अडचणदाखवणे",
       "page": 5
     },
     {
-      "level": "H3",
-      "text": "२.२\nअंतर",
+      "level": "H2",
+      "text": "२.२ अंतर",
       "page": 5
     },
     {
-      "level": "H3",
-      "text": "२.३\nभाषावटंक",
+      "level": "H2",
+      "text": "२.३ भाषावटंक",
       "page": 7
     },
     {
-      "level": "H3",
-      "text": "२.३.१\nग࣊णत",
+      "level": "H2",
+      "text": "२.३.१ ग࣊णत",
       "page": 10
     },
     {
-      "level": "H3",
-      "text": "२.४\nनमुनामजकूर",
+      "level": "H2",
+      "text": "२.४ नमुनामजकूर",
       "page": 10
     },
     {
-      "level": "H3",
-      "text": "२.४\nनमुनामजकूर २.४.१\nपिरԏेद",
+      "level": "H2",
+      "text": "२.४ नमुनामजकूर २.४.१ पिरԏेद",
       "page": 10
     },
     {
-      "level": "H3",
-      "text": "२.४.२\nद࠼ऐवज",
+      "level": "H2",
+      "text": "२.४.२ द࠼ऐवज",
       "page": 10
     },
     {
-      "level": "H3",
+      "level": "H2",
       "text": "GNU Free Documentation License",
       "page": 12
     },
     {
-      "level": "H3",
+      "level": "H2",
       "text": "<https://fsf.org/>",
       "page": 12
     },
     {
-      "level": "H3",
+      "level": "H2",
       "text": "Preamble",
       "page": 12
     },
     {
-      "level": "H2",
+      "level": "H1",
       "text": "1. APPLICABILITY AND DEFINITIONS",
       "page": 12
     },
     {
-      "level": "H2",
+      "level": "H1",
       "text": "2. VERBATIM COPYING",
       "page": 14
     },
@@ -92,7 +102,7 @@
       "page": 15
     },
     {
-      "level": "H2",
+      "level": "H1",
       "text": "4. MODIFICATIONS",
       "page": 15
     },
@@ -102,7 +112,7 @@
       "page": 18
     },
     {
-      "level": "H2",
+      "level": "H1",
       "text": "6. COLLECTIONS OF DOCUMENTS",
       "page": 18
     },
@@ -112,12 +122,12 @@
       "page": 19
     },
     {
-      "level": "H2",
+      "level": "H1",
       "text": "8. TRANSLATION",
       "page": 19
     },
     {
-      "level": "H2",
+      "level": "H1",
       "text": "9. TERMINATION",
       "page": 19
     },
@@ -127,7 +137,7 @@
       "page": 20
     },
     {
-      "level": "H2",
+      "level": "H1",
       "text": "11. RELICENSING",
       "page": 20
     },
@@ -137,7 +147,7 @@
       "page": 21
     },
     {
-      "level": "H3",
+      "level": "H2",
       "text": "संज्ञासूची",
       "page": 23
     }

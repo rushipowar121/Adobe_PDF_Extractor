@@ -1,9 +1,19 @@
 {
-  "title": "To Present a Proposal for Developing \nthe Business Plan for the Ontario \nDigital Library",
+  "title": "To Present a Proposal for Developing the Business Plan for the Ontario Digital Library",
   "outline": [
     {
       "level": "H1",
-      "text": "Ontario’s Digital Library",
+      "text": "RFP: R RFP: R RFP: R RFP: Reeeequest f quest f quest f quest foooor Pr r Pr r Pr r Proposal oposal oposal oposal",
+      "page": 0
+    },
+    {
+      "level": "H2",
+      "text": "Ontario’s Digital Library A Critical Component for Implementing Ontario’s Road Map to Prosperity Strategy",
+      "page": 1
+    },
+    {
+      "level": "H1",
+      "text": "A Critical Component for Implementing Ontario’s Road Map to Prosperity Strategy",
       "page": 1
     },
     {
@@ -17,7 +27,7 @@
       "page": 2
     },
     {
-      "level": "H3",
+      "level": "H2",
       "text": "Equitable access for all Ontarians:",
       "page": 3
     },
@@ -27,12 +37,12 @@
       "page": 3
     },
     {
-      "level": "H3",
+      "level": "H2",
       "text": "Shared governance structure:",
       "page": 3
     },
     {
-      "level": "H3",
+      "level": "H2",
       "text": "Shared funding:",
       "page": 3
     },
@@ -42,43 +52,48 @@
       "page": 4
     },
     {
-      "level": "H3",
-      "text": "Access: to the “deep” web (i.e. Commercial, purchased electronic services) \nto credible web sites and electronic resources \nto digital government information \nto local digital collections",
+      "level": "H2",
+      "text": "Access: to the “deep” web (i.e. Commercial, purchased electronic services) to credible web sites and electronic resources to digital government information to local digital collections",
       "page": 4
     },
     {
       "level": "H3",
-      "text": "Guidance and Advice: to support e-learning \nto support citizens, in real-time, as they try to use electronic resources \nto assist citizens as they use web-links \nTraining:",
-      "page": 4
-    },
-    {
-      "level": "H3",
-      "text": "to support e-learning \nto support citizens, in real-time, as they try to use electronic resources \nto assist citizens as they use web-links \nTraining: for library workers \nfor the general public",
-      "page": 4
-    },
-    {
-      "level": "H3",
-      "text": "Technological Support: of common standards for the preservation and archiving local digital content \nof a common interface to ODL resources and services that can be imbedded in local \nlibrary web sites",
+      "text": "Guidance and Advice: to support e-learning to support citizens, in real-time, as they try to use electronic resources to assist citizens as they use web-links",
       "page": 4
     },
     {
       "level": "H2",
-      "text": "For each Ontario citizen it could mean: One local point of entry to access seamless electronic library services and \nresources for their personal, educational and professional needs; \nAccess to credible, high-quality, user-friendly electronic services through their \ncommunity, school, or academic library; \nConfidence that the electronic services and sources they – and their children \n– are using are safe, valid, and bringing them both global and local \nperspectives; \nElectronic information and tools that enhance job skills and the learning \nexperience",
+      "text": "to support e-learning to support citizens, in real-time, as they try to use electronic resources to assist citizens as they use web-links Training: for library workers for the general public",
       "page": 4
     },
     {
       "level": "H2",
-      "text": "For each Ontario student it could mean: One local point of entry to quality, curriculum- based electronic information \nresources and services \nConnection to their individual educational environment, whether at the \nelementary, secondary or post-secondary levels",
+      "text": "Provincial Purchasing & Licensing: of electronic content on a consortia basis for all member libraries",
       "page": 4
     },
     {
       "level": "H2",
-      "text": "For each Ontario library it could mean: One point of entry for themselves and their clientele to quality electronic \nresources and services that support and enhance their collections, programs \nand services \nThe opportunity to show case their local community, collections, services, and \nexpertise \nThe opportunity to gain from the provincial, collaborative partnership in order \nto provide a seamless gateway to digital resources and services",
+      "text": "Technological Support: of common standards for the preservation and archiving local digital content of a common interface to ODL resources and services that can be imbedded in local library web sites",
+      "page": 4
+    },
+    {
+      "level": "H2",
+      "text": "For each Ontario citizen it could mean: One local point of entry to access seamless electronic library services and resources for their personal, educational and professional needs; Access to credible, high-quality, user-friendly electronic services through their community, school, or academic library; Confidence that the electronic services and sources they – and their children – are using are safe, valid, and bringing them both global and local perspectives; Electronic information and tools that enhance job skills and the learning experience",
+      "page": 4
+    },
+    {
+      "level": "H2",
+      "text": "For each Ontario student it could mean: One local point of entry to quality, curriculum- based electronic information resources and services Connection to their individual educational environment, whether at the elementary, secondary or post-secondary levels",
+      "page": 4
+    },
+    {
+      "level": "H2",
+      "text": "For each Ontario library it could mean: One point of entry for themselves and their clientele to quality electronic resources and services that support and enhance their collections, programs and services The opportunity to show case their local community, collections, services, and expertise The opportunity to gain from the provincial, collaborative partnership in order to provide a seamless gateway to digital resources and services",
       "page": 5
     },
     {
       "level": "H2",
-      "text": "For the Ontario government it could mean: A point of entry to information services and resources for all Ontario citizens, \nconnecting to portal initiatives. \nSupport of the Ontario E-Learning strategy through a collaborative digital \nlibrary initiative that positions Ontario on the global e-learning scene \nImproved access and flexibility for all students at all ages and stages \n(supports Ontario’s lifelong learning strategy) \nThe opportunity to address emerging job skills shortages and facilitate school \nto work and job to job transitions with the necessary information and \nknowledge supports and tools",
+      "text": "For the Ontario government it could mean: A point of entry to information services and resources for all Ontario citizens, connecting to portal initiatives. Support of the Ontario E-Learning strategy through a collaborative digital library initiative that positions Ontario on the global e-learning scene Improved access and flexibility for all students at all ages and stages (supports Ontario’s lifelong learning strategy) The opportunity to address emerging job skills shortages and facilitate school to work and job to job transitions with the necessary information and knowledge supports and tools",
       "page": 5
     },
     {
@@ -87,18 +102,18 @@
       "page": 6
     },
     {
-      "level": "H2",
+      "level": "H3",
       "text": "Evaluation and Awarding of Contract",
       "page": 7
     },
     {
-      "level": "H2",
-      "text": "Appendix A:  ODL Envisioned Phases & Funding",
+      "level": "H3",
+      "text": "Appendix A: ODL Envisioned Phases & Funding",
       "page": 8
     },
     {
       "level": "H3",
-      "text": "Phase I:  Business Planning",
+      "text": "Phase I: Business Planning",
       "page": 8
     },
     {
@@ -107,14 +122,24 @@
       "page": 8
     },
     {
-      "level": "H3",
-      "text": "Phase III: Operating and Growing the ODL",
+      "level": "H2",
+      "text": "Timeline: April 2004 – December 2006 Funding Requested: Funding from other states and provinces suggest that the ODL could receive funding of up to $50 Million (over 3 years). Funding to be provided partnership of government, library stakeholders and other interested parties.",
       "page": 8
     },
     {
       "level": "H2",
+      "text": "Phase III: Operating and Growing the ODL",
+      "page": 8
+    },
+    {
+      "level": "H3",
       "text": "OVERVIEW OF ODL FUNDING MODEL",
       "page": 9
+    },
+    {
+      "level": "H2",
+      "text": "Appendix B: ODL Steering Committee Terms of Reference",
+      "page": 10
     },
     {
       "level": "H3",
@@ -132,12 +157,17 @@
       "page": 10
     },
     {
+      "level": "H2",
+      "text": "4. Appointment Criteria and Process",
+      "page": 11
+    },
+    {
       "level": "H3",
       "text": "5. Term",
       "page": 11
     },
     {
-      "level": "H3",
+      "level": "H2",
       "text": "6. Chair",
       "page": 11
     },
@@ -147,13 +177,13 @@
       "page": 11
     },
     {
-      "level": "H2",
+      "level": "H3",
       "text": "9. Financial and Administrative Policies",
       "page": 12
     },
     {
-      "level": "H2",
-      "text": "Appendix C: \nODL’s Envisioned Electronic Resources",
+      "level": "H3",
+      "text": "Appendix C: ODL’s Envisioned Electronic Resources",
       "page": 13
     }
   ]
